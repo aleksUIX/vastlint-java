@@ -31,8 +31,8 @@ tasks.withType<Javadoc>().configureEach {
     (options as StandardJavadocDocletOptions).addBooleanOption("Xdoclint:none", true)
 }
 
-val grpcVersion = "1.85.1"
-val protobufVersion = "4.36.2"
+val grpcVersion = "1.86.0"
+val protobufVersion = "4.37.0"
 
 dependencies {
     api("io.grpc:grpc-protobuf:$grpcVersion")
@@ -80,7 +80,7 @@ publishing {
             from(components["java"])
             pom {
                 name.set("vastlint")
-                description.set("gRPC client for VASTlint. Same IAB VAST catalog as the CLI, Go, and Erlang bindings.")
+                description.set("Java gRPC client for VASTlint. Validate VAST 4.4.1 inline SIMID HTML with a 0.17.0 or newer server.")
                 url.set("https://github.com/aleksUIX/vastlint-java")
                 licenses {
                     license {
