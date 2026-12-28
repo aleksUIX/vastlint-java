@@ -32,7 +32,7 @@ tasks.withType<Javadoc>().configureEach {
 }
 
 val grpcVersion = "1.86.0"
-val protobufVersion = "4.37.0"
+val protobufVersion = "4.37.1"
 
 dependencies {
     api("io.grpc:grpc-protobuf:$grpcVersion")
